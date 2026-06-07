@@ -1,0 +1,1 @@
+console.log(Git and Linux commands has been perfectly run)
